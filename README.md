@@ -6,7 +6,7 @@
 
 **Involuntary Musical Imagery Edition**
 
-![Version](https://img.shields.io/badge/version-0.1.0-7953ad?style=flat-square)
+![Version](https://img.shields.io/badge/browser-0.2.0-7953ad?style=flat-square)
 [![Windows portable](https://github.com/freneticphonetic/alvin-exe/actions/workflows/windows.yml/badge.svg)](https://github.com/freneticphonetic/alvin-exe/actions/workflows/windows.yml)
 [![Browser edition](https://github.com/freneticphonetic/alvin-exe/actions/workflows/pages.yml/badge.svg)](https://github.com/freneticphonetic/alvin-exe/actions/workflows/pages.yml)
 
@@ -48,14 +48,14 @@ THEODORE.SYS  : Eating a sandwich.
 Administrator response: ALVIIIIIIIIIN!!!
 ```
 
-## The next direction — 0.2.0
+## Browser edition — 0.2.0
 
-*Compulsive Manipulation Edition* (planned, not yet implemented).
+*Compulsive Manipulation Edition* (initial implementation; runtime validation pending).
 
 An expressive XY touch surface, momentary stutter and freeze pads, bouncing playback, wobble, glitch, and a spinner with simulated inertia. Conventional effects become secondary controls. The red administrative reset remains central: play freely, stop immediately.
 
 ## Current foundation
-Windows: waveform selection, PCM16 WAV import, looping, reverse, gain and bitcrushing. Changes take effect on the next Play. Browser: Web Audio playback, loop selection, reverse, coupled pitch/speed, low-pass, quantization, delay, pan, gain, randomization and undo/redo. No independent stretch, granular synthesis or comprehensive modulation yet. Browser position is approximate during rate changes. Native controls are standard Win32 controls, not yet the final violet design.
+Windows: waveform selection, PCM16 WAV import, looping, reverse, gain and bitcrushing. Changes take effect on the next Play. Browser: Web Audio playback, loop selection, reverse, coupled pitch/speed, low-pass, quantization, delay, pan, gain, randomization and undo/redo. Browser 0.2.0 adds experimental overlapping-grain pitch/speed separation, momentary effects, XY gestures, sample-rate reduction, resonance and adjustable delay. The browser engine uses the legacy ScriptProcessor API; latency and grain quality need device testing. Native 0.1.0 remains unchanged. Full waveform scrubbing and native performance parity remain planned. Native controls are standard Win32 controls, not yet the final violet design.
 
 ## Build
 On Windows with Visual Studio C++ and CMake:
