@@ -1,18 +1,58 @@
-# 🟣 ALVIN.EXE
-### Audio Fidget Spinner · 0.1.0
+<div align="center">
+
+# ALVIN.EXE
+
+### AUDIO FIDGET SPINNER
+
 **Involuntary Musical Imagery Edition**
 
-> Three files. Three chipmunks. Zero legitimate productivity.
+![Version](https://img.shields.io/badge/version-0.1.0-7953ad?style=flat-square)
+[![Windows portable](https://github.com/freneticphonetic/alvin-exe/actions/workflows/windows.yml/badge.svg)](https://github.com/freneticphonetic/alvin-exe/actions/workflows/windows.yml)
+[![Browser edition](https://github.com/freneticphonetic/alvin-exe/actions/workflows/pages.yml/badge.svg)](https://github.com/freneticphonetic/alvin-exe/actions/workflows/pages.yml)
 
-A recreational single-sample audio instrument from Frenetic Research. No tracks, no arrangement, no obligation to produce anything.
+*Three files. Three chipmunks. Zero legitimate productivity.*
 
-[Browser edition](https://freneticphonetic.github.io/alvin-exe/) · [Windows builds](https://github.com/freneticphonetic/alvin-exe/actions)
+**[▶ PLAY IN YOUR BROWSER](https://freneticphonetic.github.io/alvin-exe/)** · **[↓ WINDOWS BUILDS](https://github.com/freneticphonetic/alvin-exe/actions)**
+
+</div>
+
+---
+
+## Project philosophy
+
+The fundamental distinction is that we're not simply adding more audio effects. We're making the act of manipulating audio pleasurable in itself.
+
+A DAW rewards the result of manipulation.
+
+**ALVIN should reward the manipulation.**
+
+Every gesture should invite another gesture. Nothing needs to be accomplished.
+
+**Professional-grade recreational nonsense. 💜🐿️**
+
+No tracks. No arrangement timeline. No obligation to produce anything. ALVIN is a recreational single-sample instrument: sound as a tactile material, not a deliverable.
+
+## Three files. Three chipmunks.
 
 | Component | Purpose |
 |---|---|
-| ALVIN.EXE | Native Win32 interface and waveOut playback |
-| SIMON.DLL | Sample quantization and bounded gain |
-| THEODORE.SYS | Ordinary PCM WAV data, not a driver |
+| `ALVIN.EXE` | Native Win32 interface and waveOut playback |
+| `SIMON.DLL` | Sample quantization and bounded gain |
+| `THEODORE.SYS` | Ordinary PCM WAV data, not a driver |
+
+```text
+ALVIN.EXE     : Recursive musical persistence detected.
+SIMON.DLL     : Overthinking.
+THEODORE.SYS  : Eating a sandwich.
+
+Administrator response: ALVIIIIIIIIIN!!!
+```
+
+## The next direction — 0.2.0
+
+*Compulsive Manipulation Edition* (planned, not yet implemented).
+
+An expressive XY touch surface, momentary stutter and freeze pads, bouncing playback, wobble, glitch, and a spinner with simulated inertia. Conventional effects become secondary controls. The red administrative reset remains central: play freely, stop immediately.
 
 ## Current foundation
 Windows: waveform selection, PCM16 WAV import, looping, reverse, gain and bitcrushing. Changes take effect on the next Play. Browser: Web Audio playback, loop selection, reverse, coupled pitch/speed, low-pass, quantization, delay, pan, gain, randomization and undo/redo. No independent stretch, granular synthesis or comprehensive modulation yet. Browser position is approximate during rate changes. Native controls are standard Win32 controls, not yet the final violet design.
