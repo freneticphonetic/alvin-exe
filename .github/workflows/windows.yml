@@ -1,0 +1,16 @@
+name: Windows portable
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -A x64
+      - run: cmake --build build --config Release
+      - run: ctest --test-dir build -C Release --output-on-failure
+      - run: cmake --install build --config Release --prefix portable
+      - run: Compress-Archive -Path portable/* -DestinationPath ALVIN-0.1.0-windows.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ALVIN-0.1.0-windows
+          path: ALVIN-0.1.0-windows.zip
